@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cromia Club · Colour analysis waitlist, Lisbon</title>
+<meta name="claude:search" content="A mobile waitlist landing page for an in-person colour analysis service, meant for an Instagram bio link. Visitors read what a session includes, switch between Italian, English and Portuguese, and tap a button to send a DM. Cream background, deep aubergine card, gold buttons, bold sans titles with a script accent.">
+<meta name="description" content="In-person colour analysis in Lisbon, in Italian, English or Portuguese. 90 minutes, 100 EUR. Join the waitlist.">
+<meta name="theme-color" content="#2A1A45">
+<style>
+@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:800;font-display:swap;src:url(fonts/inter-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Sacramento";font-weight:400;font-display:swap;src:url(fonts/sacramento-latin-400-normal.woff2) format("woff2")}
+:root{--cream:#F4EFE6;--aub:#2A1A45;--gold:#B08A3E;--ink:#2A1A45;--muted:#6B5F72;--line:rgba(42,26,69,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--ink);font:400 16px/1.55 "Inter",system-ui,sans-serif;min-height:100vh}
+a{color:inherit}
+.wrap{max-width:480px;margin:0 auto;padding:20px 22px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font:800 12px/1 "Inter";letter-spacing:.22em;text-transform:uppercase}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:transparent;color:var(--ink);font:600 12px/1 "Inter";letter-spacing:.08em;padding:8px 11px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--aub);color:var(--cream)}
+.hero{position:relative;margin-top:34px;padding-bottom:8px}
+.dots{display:flex;gap:8px;margin-bottom:22px}
+.dots span{width:22px;height:22px;border-radius:50%}
+.kick{font:600 12px/1.3 "Inter";letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+h1{font:800 44px/1 "Inter";letter-spacing:-.035em;margin-top:12px;text-transform:uppercase}
+h1 .script{display:block;font:400 64px/.9 "Sacramento",cursive;letter-spacing:0;text-transform:none;color:var(--gold);margin-top:6px}
+.lead{margin-top:18px;font-size:17px;color:var(--muted)}
+.card{margin-top:28px;background:var(--aub);color:var(--cream);border-radius:22px;padding:24px 22px}
+.facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;text-align:center}
+.facts div{border:1px solid rgba(244,239,230,.18);border-radius:14px;padding:12px 6px}
+.facts b{display:block;font:800 22px/1.1 "Inter";letter-spacing:-.02em}
+.facts small{display:block;margin-top:4px;font:600 10.5px/1.25 "Inter";letter-spacing:.12em;text-transform:uppercase;color:#D9C9A3}
+.card h2{font:800 13px/1 "Inter";letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:24px 0 12px}
+.card ul{list-style:none}
+.card li{position:relative;padding:7px 0 7px 26px;border-top:1px solid rgba(244,239,230,.12);font-size:15px}
+.card li:first-child{border-top:0}
+.card li:before{content:"";position:absolute;left:2px;top:14px;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+.cta{display:block;margin-top:26px;text-align:center;text-decoration:none;background:var(--gold);color:#fff;border-radius:999px;padding:17px 20px;font:800 15px/1.1 "Inter";letter-spacing:.06em;text-transform:uppercase;box-shadow:0 10px 24px rgba(176,138,62,.35)}
+.cta:active{transform:translateY(1px)}
+.cta.alt{background:transparent;color:var(--aub);border:2px solid var(--aub);box-shadow:none;margin-top:12px}
+.cta[hidden]{display:none}
+.note{margin-top:12px;text-align:center;font-size:13px;color:var(--muted)}
+.steps{margin-top:34px;counter-reset:s}
+.steps h2,.faq h2{font:800 13px/1 "Inter";letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.step{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.step:before{counter-increment:s;content:counter(s);flex:0 0 30px;height:30px;border-radius:50%;background:var(--aub);color:var(--cream);font:800 14px/30px "Inter";text-align:center}
+.step p{font-size:15px}
+.faq{margin-top:34px}
+details{border-top:1px solid var(--line);padding:14px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:600 15px/1.35 "Inter";list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:800 18px/1 "Inter";color:var(--gold)}
+details[open] summary:after{content:"–"}
+details p{margin-top:8px;font-size:15px;color:var(--muted)}
+.sign{margin-top:38px;text-align:center}
+.sign .script{font:400 40px/1 "Sacramento",cursive;color:var(--gold)}
+.sign a{display:inline-block;margin-top:8px;font:800 12px/1 "Inter";letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top">
+    <div class="brand">The Cromia Club</div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="it">IT</button>
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="pt">PT</button>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="dots" aria-hidden="true">
+      <span style="background:#71262E"></span><span style="background:#B08A3E"></span><span style="background:#34483D"></span><span style="background:#40294F"></span><span style="background:#E5D3B7"></span>
+    </div>
+    <p class="kick" data-t="kick"></p>
+    <h1><span data-t="h1a"></span><span class="script" data-t="h1b"></span></h1>
+    <p class="lead" data-t="lead"></p>
+  </section>
+
+  <section class="card">
+    <div class="facts">
+      <div><b>90'</b><small data-t="fMin"></small></div>
+      <div><b>100€</b><small data-t="fPrice"></small></div>
+      <div><b>IT·EN·PT</b><small data-t="fLang"></small></div>
+    </div>
+    <h2 data-t="getTitle"></h2>
+    <ul>
+      <li data-t="g1"></li>
+      <li data-t="g2"></li>
+      <li data-t="g3"></li>
+      <li data-t="g4"></li>
+    </ul>
+  </section>
+
+  <a class="cta" id="ctaDm" href="https://ig.me/m/thecromiaclub" target="_blank" rel="noopener" data-t="cta"></a>
+  <a class="cta alt" id="ctaForm" href="#" target="_blank" rel="noopener" hidden data-t="ctaForm"></a>
+  <p class="note" data-t="ctaNote"></p>
+
+  <section class="steps">
+    <h2 data-t="howTitle"></h2>
+    <div class="step"><p data-t="s1"></p></div>
+    <div class="step"><p data-t="s2"></p></div>
+    <div class="step"><p data-t="s3"></p></div>
+  </section>
+
+  <section class="faq">
+    <h2 data-t="faqTitle"></h2>
+    <details><summary data-t="q1"></summary><p data-t="a1"></p></details>
+    <details><summary data-t="q2"></summary><p data-t="a2"></p></details>
+    <details><summary data-t="q3"></summary><p data-t="a3"></p></details>
+    <details><summary data-t="q4"></summary><p data-t="a4"></p></details>
+  </section>
+
+  <footer class="sign">
+    <div class="script" data-t="signoff"></div>
+    <a href="https://www.instagram.com/thecromiaclub/" target="_blank" rel="noopener">@thecromiaclub</a>
+  </footer>
+</main>
+
+<script>
+/* Optional: paste the link of a sign-up form (Tally, Google Forms...) here to show a second button. */
+const FORM_URL = "";
+
+const T = {
+  en: {
+    kick: "Colour analysis · Lisbon",
+    h1a: "Find your",
+    h1b: "colours",
+    lead: "Your season, your metals, your lipstick shades: one personal palette to take home. January 2027 spots are opening now.",
+    fMin: "minutes", fPrice: "per session", fLang: "your language",
+    getTitle: "What you get",
+    g1: "Your colour season, tested with fabric drapes in person",
+    g2: "Gold or silver: the metals that light you up",
+    g3: "Your colour card, the same day",
+    g4: "A personal report within about two weeks",
+    cta: "Join the waitlist on Instagram",
+    ctaForm: "Join with email",
+    ctaNote: "Send the word PALETTE in a DM and I'll reply with the available dates.",
+    howTitle: "How it works",
+    s1: "Tap the button and send me PALETTE in a DM.",
+    s2: "I reply with the free dates and we pick yours.",
+    s3: "We meet in Lisbon for 90 minutes and you leave with your palette.",
+    faqTitle: "Good to know",
+    q1: "Where does it happen?", a1: "In Lisbon. You get the exact address when your date is confirmed.",
+    q2: "Which language?", a2: "Italian, English or Portuguese: you choose.",
+    q3: "How should I come?", a3: "Ideally with little or no make-up and your hair free, so we see your natural colouring.",
+    q4: "Is joining the waitlist a commitment?", a4: "No. It just means you hear about the dates first.",
+    signoff: "see you soon"
+  },
+  it: {
+    kick: "Armocromia · Lisbona",
+    h1a: "Scopri i tuoi",
+    h1b: "colori",
+    lead: "La tua stagione, i tuoi metalli, i tuoi rossetti: una palette personale da portare a casa. Si aprono ora i posti per gennaio 2027.",
+    fMin: "minuti", fPrice: "a sessione", fLang: "la tua lingua",
+    getTitle: "Cosa ricevi",
+    g1: "La tua stagione cromatica, testata dal vivo con i drappi",
+    g2: "Oro o argento: i metalli che ti illuminano",
+    g3: "La tua palette personale, il giorno stesso",
+    g4: "Un report personale entro circa due settimane",
+    cta: "Entra in lista su Instagram",
+    ctaForm: "Iscriviti con l'email",
+    ctaNote: "Scrivimi PALETTE in DM e ti rispondo con le date disponibili.",
+    howTitle: "Come funziona",
+    s1: "Tocca il pulsante e mandami PALETTE in DM.",
+    s2: "Ti rispondo con le date libere e scegliamo la tua.",
+    s3: "Ci vediamo a Lisbona per 90 minuti e torni a casa con la tua palette.",
+    faqTitle: "Da sapere",
+    q1: "Dove si svolge?", a1: "A Lisbona. L'indirizzo preciso te lo mando quando confermiamo la data.",
+    q2: "In che lingua?", a2: "Italiano, inglese o portoghese: scegli tu.",
+    q3: "Come devo presentarmi?", a3: "Possibilmente con poco o niente trucco e i capelli liberi, così vediamo i tuoi colori naturali.",
+    q4: "Entrare in lista mi impegna?", a4: "No. Significa solo che saprai le date per prima.",
+    signoff: "a presto"
+  },
+  pt: {
+    kick: "Análise de cor · Lisboa",
+    h1a: "Descobre as tuas",
+    h1b: "cores",
+    lead: "A tua estação, os teus metais, os teus batons: uma paleta pessoal para levar para casa. As vagas para janeiro de 2027 estão a abrir.",
+    fMin: "minutos", fPrice: "por sessão", fLang: "a tua língua",
+    getTitle: "O que recebes",
+    g1: "A tua estação de cor, testada ao vivo com tecidos",
+    g2: "Dourado ou prateado: os metais que te iluminam",
+    g3: "O teu cartão de cores, no próprio dia",
+    g4: "Um relatório pessoal em cerca de duas semanas",
+    cta: "Entra na lista no Instagram",
+    ctaForm: "Inscreve-te por email",
+    ctaNote: "Envia-me PALETTE por DM e respondo com as datas disponíveis.",
+    howTitle: "Como funciona",
+    s1: "Toca no botão e envia-me PALETTE por DM.",
+    s2: "Respondo com as datas livres e escolhemos a tua.",
+    s3: "Encontramo-nos em Lisboa durante 90 minutos e sais com a tua paleta.",
+    faqTitle: "Bom saber",
+    q1: "Onde é?", a1: "Em Lisboa. Recebes a morada exata quando a data estiver confirmada.",
+    q2: "Em que língua?", a2: "Italiano, inglês ou português: tu escolhes.",
+    q3: "Como devo vir?", a3: "De preferência com pouca ou nenhuma maquilhagem e o cabelo solto, para vermos as tuas cores naturais.",
+    q4: "Entrar na lista é um compromisso?", a4: "Não. Só significa que sabes as datas em primeiro lugar.",
+    signoff: "até já"
+  }
+};
+
+function setLang(l){
+  if(!T[l]) l = "en";
+  const d = T[l];
+  document.documentElement.lang = l;
+  document.querySelectorAll("[data-t]").forEach(el => { el.textContent = d[el.dataset.t] || ""; });
+  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === l));
+  try { localStorage.setItem("tcc-lang", l); } catch(e) {}
+}
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+
+if (FORM_URL.startsWith("https://")) { const f = document.getElementById("ctaForm"); f.href = FORM_URL; f.hidden = false; }
+
+let saved = null; try { saved = localStorage.getItem("tcc-lang"); } catch(e) {}
+const nav = (navigator.language || "en").slice(0,2).toLowerCase();
+setLang(new URLSearchParams(location.search).get("lang") || saved || (T[nav] ? nav : "en"));
+</script>
+</body>
+</html>
